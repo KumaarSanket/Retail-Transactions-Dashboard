@@ -8,6 +8,7 @@
 ![Revenue](https://img.shields.io/badge/Revenue-£8.91M-00695C?style=for-the-badge)
 
 
+![Retail Transactions Dashboard](Retail%20Transactions%20Dashboard.jpeg)
 
 > Data Analytics Portfolio · K.S. · Tool: Power BI Desktop
 
